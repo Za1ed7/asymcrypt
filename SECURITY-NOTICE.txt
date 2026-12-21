@@ -1,0 +1,1 @@
+AsymCrypt is an educational academic demonstrator only. Do not use its RSA or ECC routines to protect real data.

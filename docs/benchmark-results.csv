@@ -1,0 +1,9 @@
+message_length_chars,algorithm,key_generation_seconds,encryption_seconds,decryption_seconds
+10,RSA-3072,0.7521,0.0032,0.6034
+10,ECC-labelled-Curve25519,0.0068,0.0147,0.0065
+100,RSA-3072,2.0338,0.0155,6.0225
+100,ECC-labelled-Curve25519,0.0085,0.0310,0.0088
+1000,RSA-3072,9.1936,0.0853,12.2546
+1000,ECC-labelled-Curve25519,0.0059,0.0690,0.0102
+10000,RSA-3072,4.9913,1.2504,21.8469
+10000,ECC-labelled-Curve25519,0.0089,0.4744,0.0590
