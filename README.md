@@ -1,5 +1,9 @@
 # AsymCrypt - RSA and Elliptic-Curve Cryptography Study
 
+[![Tests](https://github.com/Za1ed7/asymcrypt/actions/workflows/tests.yml/badge.svg)](https://github.com/Za1ed7/asymcrypt/actions/workflows/tests.yml)
+![CI Python](https://img.shields.io/badge/CI%20Python-3.12-blue?logo=python&logoColor=white)
+[![License](https://img.shields.io/github/license/Za1ed7/asymcrypt?label=license)](https://github.com/Za1ed7/asymcrypt/blob/main/LICENSE)
+
 **Primary Developer:** `Za1ed7`
 **Project type:** Academic cryptography demonstrator
 **Language:** Python
